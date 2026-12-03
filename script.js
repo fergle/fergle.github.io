@@ -123,6 +123,7 @@ const defaultLinks = {
         { name: 'Radiopeadia', url: 'https://radiopaedia.org/articles/labelled-imaging-anatomy-cases', icon: 'fa-solid fa-skull' },
         { name: 'Castle Mountain', url: 'https://castlemountain.dk/atlas/index.php?page=modules', icon: 'fa-solid fa-skull' },
         { name: 'Case Stacks', url: 'https://casestacks.com/anatomy', icon: 'fa-solid fa-skull' },
+        { name: 'Radiopaedia', url: 'https://radiopaedia.org/search?scope=articles&sort=date_of_last_edit', icon: 'fa-solid fa-skull' }
     ],
     'mri': [
         { name: 'MRI Questions', url: 'https://www.mriquestions.com/index.html', icon: 'fa-solid fa-magnet' },
