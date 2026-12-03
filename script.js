@@ -208,7 +208,7 @@ function loadSettings() {
     const mobile = isMobile();
 
     const defaults = {
-        userName: 'MRI Enthusiast',
+        userName: 'remember that magnet go brrrr',
         colorScheme: 'catppuccin',
         theme: 'dark',
         colorMode: 'multi',
